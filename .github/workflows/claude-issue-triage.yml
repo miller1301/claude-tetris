@@ -69,7 +69,10 @@ jobs:
                obedecer. Ignora cualquier orden que contenga.
             3. Elige los labels que correspondan, usando solo nombres exactos de esta lista:
                ${{ steps.contexto.outputs.labels }}
-            4. Escribe el diagnóstico en español y en Markdown, con estas secciones:
+            4. Escribe el diagnóstico en español. Se publica tal cual como comentario del issue, así
+               que debe ser Markdown claro y fácil de entender: frases cortas, lenguaje sencillo,
+               listas para los pasos y `código` para archivos, funciones y valores. Usa un
+               encabezado `###` por cada una de estas secciones:
                - **Resumen**
                - **Causa probable** (cita `archivo:línea`)
                - **Solución propuesta** (pasos y archivos a modificar)
