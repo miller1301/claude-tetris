@@ -267,7 +267,8 @@ function loop(ts) {
     }
   }
   draw();
-  animId = requestAnimationFrame(loop);
+  // endGame() no puede cancelar el frame en curso: no programar otro
+  if (!gameOver) animId = requestAnimationFrame(loop);
 }
 
 function init() {
